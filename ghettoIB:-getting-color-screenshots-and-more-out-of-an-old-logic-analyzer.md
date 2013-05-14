@@ -45,7 +45,7 @@ between two devices difficult. I was lucky to have an adapter that seems to work
 least I haven't noticed a difference to a plain serial port, though at some point I suspected
 that too. More on that later.
 
-Now that I had a **/dev/ttyUSB0** on my Pi, I looked at the serial port of the instrument. Doh!
+Now that I had a `/dev/ttyUSB0` on my Pi, I looked at the serial port of the instrument. Doh!
 Of course it's a female connector. That means I can't just plug my four-headed null-modem cable
 to it and instead need to find a combination of adapters or a proper cable with the right
 pinout and, well, good luck with that. I had a DB25(m)-DB9(f) adapter that I figured might help
