@@ -228,12 +228,12 @@ read or until it is replaced with the result of the next query.
 ### Inside the beast
 
 The 16500B has three subsystems:
-- SYSTem subsystem              - things like configuration, data queries etc.
-- MMEMory subsystem             - filesystem
-- INTermodule subsystem         - intermodule configuration
+- **SYSTem** subsystem              - things like configuration, data queries etc.
+- **MMEMory** subsystem             - filesystem
+- **INTermodule** subsystem         - intermodule configuration
 
-Each of the subsystems have their own set of commands. Additionally there are Common commands
-(you could call them "global" commands) and top-level commands for the mainframe. Each of the
+Each of the subsystems have their own set of commands. Additionally there are **Common** commands
+(you could call them "global" commands) and **top-level** commands for the mainframe. Each of the
 actual modules have their own programming manuals and I'm not going to cover them here, I also
 still lack the programming manual for the 16532A. Their commands should be similar though. When
 using module specific commands the appropriate module needs to be chosen with `:SELect` first.
