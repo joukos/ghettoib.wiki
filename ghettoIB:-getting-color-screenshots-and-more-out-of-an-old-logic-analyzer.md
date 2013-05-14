@@ -593,7 +593,13 @@ You can get a directory listing with:
 >>> hp.mmem_catalog_query()
 ```
 
-It returns a list of `(<filename>, <type>, <description>)` or `(<filename>, <type>, <description>, <date>)` tuples. To change the current drive:
+It returns a list of `(<filename>, <type>, <description>)` or `(<filename>, <type>, <description>, <date>)` tuples. The longer form can be queried with:
+
+```python
+>>> hp.mmem_catalog_query("all")   # any argument will do
+```
+
+To change the current drive:
 
 ```python
 >>> hp.mmem_msi("INT0")         # selects hard disk
