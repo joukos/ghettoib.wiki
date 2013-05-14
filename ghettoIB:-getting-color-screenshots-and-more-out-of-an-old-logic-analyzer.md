@@ -1,6 +1,6 @@
 (I was supposed to put this to some blog but meh, this was easier. I'll probably edit it later.)
 
-(**tl;dr**: self-contained Python module for controlling IEEE 488.2 compliant instruments over RS-232.)
+**tl;dr: self-contained Python module for controlling IEEE 488.2 compliant instruments over RS-232.**
 
 ### Background
 
