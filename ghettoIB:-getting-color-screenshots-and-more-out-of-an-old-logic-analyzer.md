@@ -558,8 +558,8 @@ for this would be `:SYSTem:PRINt? SCReen`. It's usefulness compared to PCX is li
 In state listings it seems to print out the complete listing appended with PCL data. I didn't
 examine it much.
 
-The commands are categorized into groups with prefixes indicating which (sub)system they belong to: `comm_` (common), `main_` (mainframe), `syst_` (system), `mmem_`
-(mmemory) and `inter_` (intermodule). The query messages (`*OPC?` etc.) are sent with
+The commands are categorized into groups with prefixes indicating which (sub)system they belong to: `comm_` (common/global), `main_` (mainframe top-level), `syst_` (SYSTem), `mmem_`
+(MMEMory) and `inter_` (INTermodule). The query messages (`*OPC?` etc.) are sent with
 `<category>_<command>_query()`. The result is also read back and returned. For example:
 
 ```python
