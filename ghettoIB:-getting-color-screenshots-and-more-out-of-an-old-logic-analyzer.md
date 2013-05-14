@@ -284,7 +284,7 @@ or command.
 
 ### Warning
 
-**':MMEM:INIT' is dangerous: it will format storage devices.** The storage unit specifier is
+**':MMEM:INITialize' is dangerous: it will format storage devices.** The storage unit specifier is
 optional and without arguments it will immediately format the currently selected disk. I think.
 Yikes! If you happen to accidentally type this command to the instrument, hope you had the
 floppy selected or nothing of value there, because otherwise the data on its hard disk just got
