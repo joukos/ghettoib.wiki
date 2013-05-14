@@ -2,7 +2,7 @@
 
 **tl;dr: self-contained Python module for controlling IEEE 488.2 compliant instruments over RS-232.**
 
-[ghettoib-0.2.tar.gz](http://www.cs.helsinki.fi/u/strommer/ghettoib/ghettoib-0.2.tar.gz).
+Download: [ghettoib-0.2.tar.gz](http://www.cs.helsinki.fi/u/strommer/ghettoib/ghettoib-0.2.tar.gz)
 
 ### Background
 
