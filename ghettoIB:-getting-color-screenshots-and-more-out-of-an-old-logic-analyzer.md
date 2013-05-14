@@ -286,7 +286,7 @@ or command.
     :MENU 0,1                       # show hard disk menu (module 0 = system, menu 1 = hard disk)
     :LOCK 1                         # lock front panel operation (use :LOCK 0 to unlock)
 
-### Warning
+#### Warning
 
 **':MMEM:INITialize' is dangerous: it will format storage devices.** The storage unit specifier is
 optional and without arguments it will immediately format the currently selected disk. I think.
