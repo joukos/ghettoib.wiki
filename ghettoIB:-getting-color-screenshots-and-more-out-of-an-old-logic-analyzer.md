@@ -8,7 +8,7 @@ Download: [ghettoib-0.2.tar.gz](http://www.cs.helsinki.fi/u/strommer/ghettoib/gh
 
 ### Background
 
-A while back I happened to find an old (from 1992 or so) HP16500B logic analyzer mainframe for cheap. I had been trying to find information about these things prior to considering getting
+A while back I happened to find an old (from 1992 or so) **HP16500B** logic analyzer mainframe for cheap. I had been trying to find information about these things prior to considering getting
 one since they seemed fairly common items on ebay and while noisy and bulky they still have
 decent specs. The unit I got included three modules, the 16532A 1GSa/s scope, 16550A 100MHz
 state/500MHz timing logic analyzer and the 16520A pattern generator. I was very lucky to also
