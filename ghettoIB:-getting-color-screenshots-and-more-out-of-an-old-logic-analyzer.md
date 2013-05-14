@@ -411,8 +411,8 @@ while not serialport.getCTS():
         continue
 ```
 Which would check that the CTS line is high before attempting to send more data to the
-instrument. This wasn't enough though, the thing still hung after big uploads unless I padded
-the input with 32 newlines. Go figure. I found this out after trying to wake it from the frozen
+instrument. This wasn't enough though, the thing still hung after big uploads **unless I padded
+the input with 32 newlines**. Go figure. I found this out after trying to wake it from the frozen
 state by just supplying it some extra data, after which it would eventually write the file to
 the disk and continue normal operation. I suppose this has to do with the instrument reading
 fixed size blocks when binary data transfer has begun and it just craved more data.  The extra
