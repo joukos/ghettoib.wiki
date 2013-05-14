@@ -183,7 +183,7 @@ What you should consider relevant is:
 
     :SYSTEM:MENU DISPLAY,2
 
-The 'OUTPUT XXX;' and 'ENTER XXX;' parts are specific to HP-BASIC and they're just there to
+The `OUTPUT XXX;` and `ENTER XXX;` parts are specific to HP-BASIC and they're just there to
 remind you that you should use any program in any language as long as you substitute OUTPUT
 with appropriate functions that either output a line to or read a line from the serial port.
 You do **not** write 'OUTPUT XXX' to the instrument.
@@ -222,7 +222,7 @@ So basically a terminal program should do for simple queries. The above complete
 Yes, you could operate it easily with shell scripts. Though, this assumes the serial port has
 been configured properly with stty or so first.
 
-The response to the "CARDCAGE?" query would be left in the instrument's output buffer to be
+The response to the `:CARDCAGE?` query would be left in the instrument's output buffer to be
 read or until it is replaced with the result of the next query.
 
 ### Inside the beast
@@ -236,29 +236,29 @@ Each of the subsystems have their own set of commands. Additionally there are Co
 (you could call them "global" commands) and top-level commands for the mainframe. Each of the
 actual modules have their own programming manuals and I'm not going to cover them here, I also
 still lack the programming manual for the 16532A. Their commands should be similar though. When
-using module specific commands the appropriate module needs to be chosen with ':SELect' first.
+using module specific commands the appropriate module needs to be chosen with `:SELect` first.
 
-What's with the caps? When the guide says ':INTermodule:INSert' you know that it can be
-abbreviated to ':INT:INS'. That, by the way, was a 'compound header', just meaning that from
-the root of the command tree we branch to INTermodule subsystem, and from there we branch to
-the INSert command. Actually INSert requires arguments though, so ':INT:INS' is just a command
+What's with the caps? When the guide says `:INTermodule:INSert` you know that it can be
+abbreviated to `:INT:INS`. That, by the way, was a 'compound header', just meaning that from
+the root of the command tree we branch to the INTermodule subsystem, and from there we branch to
+the INSert command. Actually INSert requires arguments though, so `:INT:INS` is just a command
 header, not a complete command.
 
 The instrument has an internal command parser that attempts to turn the IEEE 488.2 instructions
 it receives into meaningful operation, ie. find a valid command by traversing a command tree
 that includes global, top-level, subsystem-specific and module-specific commands.
 
-- A colon ':' in the input means that the parser is placed at root.
+- A colon `:` in the input means that the parser is placed at root.
 - You can traverse the command tree and perform multiple commands with a single command string.
-- Each command on the same input line should be separated by a semicolon ';'.
-- The command or query is executed when the instrument receives a newline '\n', except for some
+- Each command on the same input line should be separated by a semicolon `;`.
+- The command or query is executed when the instrument receives a newline `\n`, except for some
   commands that expect block data, where the data content can be arbitrary binary data using a
   definite-length block header.
 - The parser is not case-sensitive.
-- If a command header ends with a questionmark '?', for example '*OPC?' it's a query, which
+- If a command header ends with a questionmark `?`, for example `*OPC?` is a query, which
   means the instrument is expected to answer back. Most commands that affect settings also have
-  a query form to read the current setting, ie. '*ESE <mask>' would set the ESE ('Event Status
-  Enable') register bits and '*ESE?' would query the current value.
+  a query form to read the current setting, ie. `*ESE <mask>` would set the ESE ('Event Status
+  Enable') register bits and `*ESE?` would query the current value.
 When executing a subsystem command, the parser is placed to that subsystem and subsequent
 commands within the same subsystem branch can be sent on the same command string without
 needing to prepend a command header for each, just separate the commands with a semicolon.
@@ -299,11 +299,10 @@ http://bradthx.blogspot.fi/2009/10/recovering-hp-16500b-logic-analysis.html). I 
 do the CF hack too eventually.
 
 MMEMory subsystem houses the various commands to access the disks and manipulate them.
-'INTernal0' refers the the hard disk and 'INTernal1' to the floppy disk. These strings can be
-used whenever a command has an "<msus>" parameter to designate the disk, otherwise the
+**'INTernal0'** refers to the **hard disk** and **'INTernal1'** to the **floppy disk**. These strings can be used whenever a command has an "<msus>" parameter to designate the disk, otherwise the
 currently selected disk is used.
 
-To select a disk, you can use ':MMEM:MSI' ("Mass Storage Is"). ':MMEM:MSI INT1' selects the
+To select a disk, you can use `:MMEM:MSI` ("Mass Storage Is"). `:MMEM:MSI INT1` selects the
 floppy. If you're familiar with DOS, there shouldn't be many surprises: 8+3 filenames, working
 directory separately for each drive. You can use either the slash '/' or backslash '\' as a
 directory separator and the maximum pathname length the commands will accept as arguments is 64
@@ -313,20 +312,20 @@ can be referred to with '\FILE'.
 
 ### Getting shot, part III
 
-After browsing through the guide for some time I found the ':SYSTEM:PRINT' command and noticed
+After browsing through the guide for some time I found the `:SYSTEM:PRINT` command and noticed
 that it takes a filetype as parameter and one of the possible values was color "PCX". I got
 excited because this would mean that there *is* a way to get quality screenshots as long as I
 get them out of instrument somehow. Using floppies wouldn't cut it though.
 
 To get things started I wrote a minimal program to write a line to the serial port, I used the
-':MENU 3' command to select the oscilloscope module (I have it in slot C). After I ran the
+`:MENU 3` command to select the oscilloscope module (I have it in slot C). After I ran the
 program the instrument quickly changed to the scope, thus the program worked.
 
-Encouraged by this I tried the ':SYSTEM:PRINT' command to save a .PCX to the hard disk. Seemed
+Encouraged by this I tried the `:SYSTEM:PRINT` command to save a .PCX to the hard disk. Seemed
 to work fine, now I just had to get the image out of the thing.
 
-There is a MMEMory subsystem command called ':MMEMory:DOWNload' but this of course means
-downloading data *into* the instrument, not send it out. Then there's the ':MMEMory:UPLoad?'
+There is a MMEMory subsystem command called `:MMEMory:DOWNload` but this of course means
+downloading data *into* the instrument, not send it out. Then there's the `:MMEMory:UPLoad?`
 query which actually sends a file out of the instrument.
 
 When the instrument sends binary data it formats it with a 'definite-length block data header'.
@@ -337,7 +336,7 @@ This means the following format: **#800000005Hello.**
 - **'5'** means (in this example) that 5 bytes will follow
 - **'Hello'** is the 5 bytes of actual data.
 
-Another way to encode the 'Hello' would be #15Hello.
+Another way to encode the 'Hello' would be **#15Hello**.
 
 So, to get a file out I'd just need to make a little function to receive the data when the
 instrument sends it. After a few moments I had something like this:
@@ -398,8 +397,8 @@ since if I sent the data *really* slow (say, 100 bytes / s) it worked. This was 
 even though Agilent mentions that delays may be needed for RS-232, they probably didn't mean
 this.
 
-Turns out I didn't pass the keyword parameter 'rtscts = True' to the serialport constructor so
-the buffer *was* getting clogged. **Doh!** If you use the 3-wire interface, use 'xonxoff = True'. I
+Turns out I didn't pass the keyword parameter `rtscts = True` to the serialport constructor so
+the buffer *was* getting clogged. **Doh!** If you use the 3-wire interface, use `xonxoff = True`. I
 noticed this after temporarily adding something like this in the middle of the sendblock
 method:
 
@@ -443,17 +442,17 @@ screenshot_menus("HP16500B", menumap())
 ```
 
 Menumap will iterate through all
-reasonable values for ':MENU' arguments (I wonder if there are hidden menus...), reading the
+reasonable values for `:MENU` arguments (I wonder if there are hidden menus...), reading the
 error queue after each attempt to switch the menu. If there is an error *(-211, "Legal command,
 but settings conflict")* the menu doesn't exist for the current configuration. The beeper is
 also disabled during iteration so it's not annoying even though the screen will be flooded with
 red error messages. This is actually not very efficient because it first finds the menus and
-gives the result to screenshot_menus which will re-iterate the list. But the command should
+gives the result to `screenshot_menus` which will re-iterate the list. But the command should
 work with varying module configurations. It returns the menumap list so you don't have to find
 them again.
 
-*menumap()* will return a list of all the menus available in the instrument, this of course
-varies with your module configuration.  screenshot_menus expects a menumap that it will iterate
+`menumap()` will return a list of all the menus available in the instrument, this of course
+varies with your module configuration. `screenshot_menus` expects a menumap that it will iterate
 through and call the screenshot method on each. Thus, for every existing menu a screenshot is
 saved onto the instrument's disk (using the same filename for all) and the screenshot is sent
 through serial and saved as a PNG image with the Python imaging library. With the above command
@@ -517,12 +516,12 @@ HPLA class. A typical session might look something like this:
 
 
 
-**Do not turn command headers on (`hp.syst_header(1)`) because it will cause the instrument to
+**Do NOT turn command headers on (`hp.syst_header(1)`) because it will cause the instrument to
 prepend each query response with useless strings and I didn't bother handling them.**
 
 Note that during operation the methods print a lot of debug messages, to suppress output use
-the debug=False keyword argument when creating the instance. Most of them have been omitted in
-the examples below. If you don't like color, use color=False.
+the `debug=False` keyword argument when creating the instance. Most of them have been omitted in
+the examples below. If you don't like color, use `color=False`.
 
 ```python
 >>> import ghettoib
@@ -548,7 +547,7 @@ by the class:
 ```
 
 By the way, you can also receive the current screen in PCL like the Tcl script did, the command
-for this would be ':SYSTem:PRINt? SCReen'. It's usefulness compared to PCX is limited though:
+for this would be `:SYSTem:PRINt? SCReen`. It's usefulness compared to PCX is limited though:
 
 ```python
 >>> hp.save(hp.syst_print_query("screen"), "screeny.pcl")
@@ -557,9 +556,9 @@ for this would be ':SYSTem:PRINt? SCReen'. It's usefulness compared to PCX is li
 In state listings it seems to print out the complete listing appended with PCL data. I didn't
 examine it much.
 
-The commands are categorized into comm_ (common), main_ (mainframe), syst_ (system), mmem_
-(mmemory) and inter_ (intermodule). The query messages ("*OPC?" etc.) are sent with
-<category>_<command>_query(). The result is also read back and returned. For example:
+The commands are categorized into groups with prefixes indicating which (sub)system they belong to: `comm_` (common), `main_` (mainframe), `syst_` (system), `mmem_`
+(mmemory) and `inter_` (intermodule). The query messages (`*OPC?` etc.) are sent with
+`<category>_<command>_query()`. The result is also read back and returned. For example:
 
 ```python
 >>> hp.comm_opc_query()                         # waits until other operations finish
@@ -571,7 +570,7 @@ When it's done, a "1" will appear in its output buffer. By default there also is
 for this method (15 minutes). You can override it with the keyword argument `timeout=<seconds>`.
 
 To save and load block data and other files on the controlling computer's disk, you can use the
-'save' and 'load' methods combined with commands or queries.
+`save` and `load` methods combined with commands or queries.
 
 ```python
 >>> hp.save("hello world", <filename>)
@@ -579,7 +578,7 @@ To save and load block data and other files on the controlling computer's disk, 
 'hello world'
 ```
 
-To transfer files back and worth, you can use put and get:
+To transfer files back and worth, you can use `put` and `get`:
 
 ```python
 >>> hp.put("mydata.dat")
@@ -592,7 +591,7 @@ You can get a directory listing with:
 >>> hp.mmem_catalog_query()
 ```
 
-It returns a list of (<filename>, <type>, <description>) tuples. To change the current drive:
+It returns a list of `(<filename>, <type>, <description>)` or `(<filename>, <type>, <description>, <date>)` tuples. To change the current drive:
 
 ```python
 >>> hp.mmem_msi("INT0")         # selects hard disk
