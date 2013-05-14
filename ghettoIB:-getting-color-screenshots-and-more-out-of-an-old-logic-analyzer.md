@@ -507,7 +507,7 @@ ghettoib.py. In addition you only need:
 
 - **pySerial**
 - **Python Imaging Library** 
-- (apt-get install python-serial python-imaging)
+- `apt-get install python-serial python-imaging`
 
 You don't necessarily need the imaging library if you don't intend to convert the screenshots
 to PNG, which is the default.
