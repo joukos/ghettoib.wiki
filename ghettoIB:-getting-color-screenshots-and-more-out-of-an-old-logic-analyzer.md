@@ -252,7 +252,7 @@ The instrument has an internal command parser that attempts to turn the IEEE 488
 it receives into meaningful operation, ie. find a valid command by traversing a command tree
 that includes global, top-level, subsystem-specific and module-specific commands.
 
-- A colon `:` in the input means that the parser is placed at root.
+- A colon `:` in the input means that the parser is placed at root or to signify a branch in the command tree. No whitespace is allowed around colons.
 - You can traverse the command tree and perform multiple commands with a single command string.
 - Each command on the same input line should be separated by a semicolon `;`.
 - The command or query is executed when the instrument receives a newline `\n`, except for some
