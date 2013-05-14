@@ -2,6 +2,8 @@
 
 **tl;dr: self-contained Python module for controlling IEEE 488.2 compliant instruments over RS-232.**
 
+[ghettoib-0.2.tar.gz](http://www.cs.helsinki.fi/u/strommer/ghettoib/ghettoib-0.2.tar.gz).
+
 ### Background
 
 A while back I happened to find an old (from 1992 or so) HP16500B logic analyzer mainframe for
