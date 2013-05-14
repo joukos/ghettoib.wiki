@@ -585,8 +585,8 @@ To save and load block data and other files on the controlling computer's disk, 
 To transfer files back and worth, you can use `put` and `get`:
 
 ```python
->>> hp.put("local.dat", "remote.dat") # sends "local.dat" and saves it as "remote.dat" on the instrument
->>> hp.get("local.dat, "remote.dat") # retrieves "remote.dat" and saves it as "local.dat" on the controller
+>>> hp.put("local.dat", "remote.dat") # sends local.dat and saves it as remote.dat on the instrument
+>>> hp.get("local.dat", "remote.dat") # retrieves remote.dat and saves it as local.dat on the controller
 ```
 
 You can get a directory listing with:
