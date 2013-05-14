@@ -259,6 +259,7 @@ that includes global, top-level, subsystem-specific and module-specific commands
   means the instrument is expected to answer back. Most commands that affect settings also have
   a query form to read the current setting, ie. `*ESE <mask>` would set the ESE ('Event Status
   Enable') register bits and `*ESE?` would query the current value.
+- String parameters must be quoted: `:MMEM:CD 'dir'`.
 
 When executing a subsystem command, the parser is placed to that subsystem and subsequent
 commands within the same subsystem branch can be sent on the same command string without
