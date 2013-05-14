@@ -718,7 +718,7 @@ the best way to:
 - make it multithreaded so you can control many instruments within the same REPL
 - make it fool-proof with error checks and reasonable corrective action
 
-For the lack of a better name I call it **ghettoIB**, and here is the file: [ghettoib-0.2.tar.gz](http://www.cs.helsinki.fi/u/strommer/ghettoib/ghettoib-0.2.tar.gz).
+For lack of a better name I call it **ghettoIB**, and here is the file: [ghettoib-0.2.tar.gz](http://www.cs.helsinki.fi/u/strommer/ghettoib/ghettoib-0.2.tar.gz).
 
 Jouko Strömmer
 
