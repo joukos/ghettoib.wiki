@@ -311,7 +311,7 @@ characters. You can use either absolute or relative pathnames. A file at the roo
 can be referred to with '\FILE'.
 
 
-### Getting shot, part III
+### Getting shot, part II
 
 After browsing through the guide for some time I found the `:SYSTEM:PRINT` command and noticed
 that it takes a filetype as parameter and one of the possible values was color "PCX". I got
