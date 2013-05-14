@@ -4,6 +4,8 @@
 
 Download: [ghettoib-0.2.tar.gz](http://www.cs.helsinki.fi/u/strommer/ghettoib/ghettoib-0.2.tar.gz)
 
+[Usage](https://github.com/joukos/ghettoib/wiki/ghettoIB:-getting-color-screenshots-and-more-out-of-an-old-logic-analyzer#using-the-module)
+
 ### Background
 
 A while back I happened to find an old (from 1992 or so) HP16500B logic analyzer mainframe for
