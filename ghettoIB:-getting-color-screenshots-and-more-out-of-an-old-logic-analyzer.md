@@ -721,4 +721,5 @@ For the lack of a better name I call it **ghettoIB**, and here is the file: [ghe
 
 Jouko Strömmer
 
-jouko.strommer@helsinki.fi
+jouko dot strommer at
+helsinki dot fi
