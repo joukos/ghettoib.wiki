@@ -308,7 +308,7 @@ currently selected disk is used.
 
 To select a disk, you can use `:MMEM:MSI` ("Mass Storage Is"). `:MMEM:MSI INT1` selects the
 floppy. If you're familiar with DOS, there shouldn't be many surprises: 8+3 filenames, working
-directory separately for each drive. You can use either the slash '/' or backslash '\' as a
+directory separately for each drive. You can use either the slash `/` or backslash `\` as a
 directory separator and the maximum pathname length the commands will accept as arguments is 64
 characters. You can use either absolute or relative pathnames. A file at the root of the disk
 can be referred to with `'\FILE'`.
