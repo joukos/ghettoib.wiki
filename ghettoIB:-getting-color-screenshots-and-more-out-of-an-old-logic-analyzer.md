@@ -187,7 +187,7 @@ What you should consider relevant is:
     :SYSTEM:MENU DISPLAY,2
 
 The `OUTPUT XXX;` and `ENTER XXX;` parts are specific to HP-BASIC and they're just there to
-remind you that you should use any program in any language as long as you substitute OUTPUT
+remind you that you should use any program in any language as long as you substitute them
 with appropriate functions that either output a line to or read a line from the serial port.
 You do **not** write 'OUTPUT XXX' to the instrument.
 
