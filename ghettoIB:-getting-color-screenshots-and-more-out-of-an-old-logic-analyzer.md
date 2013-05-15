@@ -2,9 +2,7 @@
 
 **tl;dr: self-contained Python module for controlling IEEE 488.2 compliant instruments over RS-232.**
 
-Download: [ghettoib-0.2.tar.gz](http://www.cs.helsinki.fi/u/strommer/ghettoib/ghettoib-0.2.tar.gz)
-
-(update: pushed on github also)
+Download: `git clone https://github.com/joukos/ghettoib.git`
 
 [Usage](https://github.com/joukos/ghettoib/wiki/ghettoIB:-getting-color-screenshots-and-more-out-of-an-old-logic-analyzer#using-the-module)
 
@@ -720,7 +718,9 @@ the best way to:
 - make it multithreaded so you can control many instruments within the same REPL
 - make it fool-proof with error checks and reasonable corrective action
 
-For lack of a better name I call it **ghettoIB**, and here is the file: [ghettoib-0.2.tar.gz](http://www.cs.helsinki.fi/u/strommer/ghettoib/ghettoib-0.2.tar.gz).
+For lack of a better name I call it **ghettoIB**, you can get it with git as usual: 
+
+`git clone https://github.com/joukos/ghettoib.git`
 
 Jouko Strömmer
 
