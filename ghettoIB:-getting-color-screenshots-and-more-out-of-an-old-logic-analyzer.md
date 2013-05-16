@@ -1,10 +1,12 @@
-(I was supposed to put this to some blog but meh, this was easier. I'll probably edit it later.)
+***
 
 **tl;dr: self-contained Python module for controlling IEEE 488.2 compliant instruments over RS-232.**
 
 Download: `git clone https://github.com/joukos/ghettoib.git`
 
 [Usage](https://github.com/joukos/ghettoib/wiki/ghettoIB:-getting-color-screenshots-and-more-out-of-an-old-logic-analyzer#using-the-module)
+
+***
 
 ### Background
 
