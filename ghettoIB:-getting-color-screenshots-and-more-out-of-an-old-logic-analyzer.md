@@ -306,7 +306,7 @@ http://bradthx.blogspot.fi/2009/10/recovering-hp-16500b-logic-analysis.html). I 
 do the CF hack too eventually.
 
 MMEMory subsystem houses the various commands to access the disks and manipulate them.
-**'INTernal0'** refers to the **hard disk** and **'INTernal1'** to the **floppy disk**. These strings can be used whenever a command has an "<msus>" parameter to designate the disk, otherwise the
+**'INTernal0'** refers to the **hard disk** and **'INTernal1'** to the **floppy disk**. These strings can be used whenever a command has an `<msus>` parameter to designate the disk, otherwise the
 currently selected disk is used.
 
 To select a disk, you can use `:MMEM:MSI` ("Mass Storage Is"). `:MMEM:MSI INT1` selects the
