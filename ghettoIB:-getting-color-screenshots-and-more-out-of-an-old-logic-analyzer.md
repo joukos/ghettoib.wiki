@@ -374,7 +374,7 @@ functionality to work as the basis for high-level functions like:
     40 SAVE SCREENSHOT
 
 Just without the BASIC. I first implemented methods to send commands and queries, then methods
-to send and read datablocks. The mainframe alone has 63 commands, so I figured it should be
+to send and read datablocks. The mainframe alone has 64 or so commands plus a query form for many of them, so I figured it should be
 enough to implement all of these and leave the module-specific programming out. While most of
 them are simple oneliner methods to call the command/query method with a certain string and
 format the replies, there are exceptions that need greater care. The query methods return
