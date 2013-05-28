@@ -149,8 +149,8 @@ printer ends up on your hard drive and I won't bother trying to get my head arou
 replicate what the Tcl script does (I looked it up and it seems rendering PCL is another one of
 those cryptic ventures with no practical solutions you can just apt-get).
 
-The script did however gave me some hope in addition to verifying that data can be received
-from the instrument and I could pursue my goal, but I would need to do it by using the RS-232C
+The script did however give me some hope in addition to verifying that data can be received
+from the instrument and I could pursue my goal, but I would need to do it using the RS-232C
 port for communications instead of printing.
 
 After digging for quite some time more online, it turns out the vast majority of the nearly
