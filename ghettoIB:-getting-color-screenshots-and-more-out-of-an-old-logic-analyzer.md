@@ -260,7 +260,7 @@ that includes global, top-level, subsystem-specific and module-specific commands
   commands that expect block data, where the data content can be arbitrary binary data using a
   definite-length block header.
 - The parser is not case-sensitive.
-- If a command header ends with a questionmark `?`, for example `*OPC?` is a query, which
+- If a command header ends with a questionmark `?` - for example `*OPC?` - it's a query, which
   means the instrument is expected to answer back. Most commands that affect settings also have
   a query form to read the current setting, ie. `*ESE <mask>` would set the ESE ('Event Status
   Enable') register bits and `*ESE?` would query the current value.
