@@ -19,14 +19,15 @@ HP-IB and RS-232C ports since I don't have the necessary module (16500L, IIRC) t
 10base-T port. A networked unit can open a client window to a running X server and is probably
 very convenient, but I haven't seen that functionality in operation.
 
-[![The HP16500B rig](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-table-thumb.jpg)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-table.jpg)
+[![The HP16500B rig](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-table-thumb.jpg)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-table.jpg)
+
 
 I have the instrument on a small table thingy that has wheels, it fits there perfectly and can
 be easily moved. I've hooked up a Raspberry Pi and various small things like a USB hub and
 tools with some velcro and velcro-like "KLETT-POWER" stuff so they tag along and can be easily
 rearranged.
 
-[![Raspberry Pi behind the analyzer](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp-rpi-thumb.jpg)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp-rpi.jpg)
+[![Raspberry Pi behind the analyzer](https://github.com/joukos/ghettoib/blob/master/images/hp-rpi-thumb.jpg)](https://github.com/joukos/ghettoib/blob/master/images/hp-rpi.jpg)
 
 But that wasn't the reason I'm writing this. While trying to look up the specs and information
 about these instruments I found it strange that there are no decent screenshots online. They
@@ -81,12 +82,12 @@ reference:
 Here's a picture of the breadboard "adapter" I have if you
 want to see a real but ugly example (obviously I need to make a more permanent solution):
 
-[![Extremely configurable serial adapter](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/adapter-thumb.jpg)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/adapter.jpg)
+[![Extremely configurable serial adapter](https://github.com/joukos/ghettoib/blob/master/images/adapter-thumb.jpg)](https://github.com/joukos/ghettoib/blob/master/images/adapter.jpg)
 
 And a couple of more pics if you really need to see more detail:
 
-* [Adapter pic 2](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/breadboard.jpg)
-* [Adapter pic 3](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/db25-closeup.jpg)
+* [Adapter pic 2](https://github.com/joukos/ghettoib/blob/master/images/breadboard.jpg)
+* [Adapter pic 3](https://github.com/joukos/ghettoib/blob/master/images/db25-closeup.jpg)
 
 After I had the breadboard set up I configured the instrument's settings in the following
 fashion:
@@ -469,36 +470,36 @@ for further use so there's no need to search them again.
 Here is a gallery of the resulting pictures for your enjoyment with the default color scheme (I
 usually use a darkish green hue):
 
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_0-0-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_0-0.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_0-1-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_0-1.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_0-2-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_0-2.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_0-3-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_0-3.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_0-4-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_0-4.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_0-5-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_0-5.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_3-0-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_3-0.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_3-1-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_3-1.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_3-2-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_3-2.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_3-3-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_3-3.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_3-4-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_3-4.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_3-5-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_3-5.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_4-0-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_4-0.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_4-1-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_4-1.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_4-2-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_4-2.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_4-3-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_4-3.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_4-4-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_4-4.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_4-5-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_4-5.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-0-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-0.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-1-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-1.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-2-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-2.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-3-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-3.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-4-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-4.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-5-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-5.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-6-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-6.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-7-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-7.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-8-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-8.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-9-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-9.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-11-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-11.png)
-[![HP16500B screenshot](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-13-thumb.png)](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/hp16500b-menus/hp16500b-menu_5-13.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_0-0-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_0-0.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_0-1-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_0-1.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_0-2-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_0-2.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_0-3-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_0-3.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_0-4-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_0-4.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_0-5-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_0-5.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_3-0-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_3-0.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_3-1-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_3-1.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_3-2-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_3-2.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_3-3-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_3-3.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_3-4-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_3-4.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_3-5-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_3-5.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_4-0-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_4-0.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_4-1-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_4-1.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_4-2-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_4-2.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_4-3-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_4-3.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_4-4-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_4-4.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_4-5-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_4-5.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-0-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-0.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-1-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-1.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-2-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-2.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-3-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-3.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-4-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-4.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-5-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-5.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-6-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-6.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-7-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-7.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-8-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-8.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-9-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-9.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-11-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-11.png)
+[![HP16500B screenshot](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-13-thumb.png)](https://github.com/joukos/ghettoib/blob/master/images/hp16500b-menus/hp16500b-menu_5-13.png)
 
 
 ### Using the module
@@ -519,7 +520,7 @@ instrument. It also creates an **HPLA** ('HP Logic Analyzer') object for you, ju
 have the right serial port settings. All of the module's functionality is defined within the
 HPLA class. A typical session might look something like this:
 
-![ghettoIB REPL](http://www.cs.helsinki.fi/u/strommer/ghettoib/img/ghettoib-repl.png)
+![ghettoIB REPL](https://github.com/joukos/ghettoib/blob/master/images/ghettoib-repl.png)
 
 
 
