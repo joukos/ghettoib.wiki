@@ -728,4 +728,4 @@ For lack of a better name I call it **ghettoIB**, you can get it with git as usu
 Jouko Strömmer
 
 jouko dot strommer at
-helsinki dot fi
+iki dot fi
